@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: repairllama
+repository-code: https://github.com/ASSERT-KTH/repairllama
+authors:
+- family-names: Silva
+  given-names: André
+- family-names: Fang
+  given-names: Sen
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: 'RepairLLaMA: Efficient Representations and Fine-Tuned Adapters for Program Repair'
+  authors:
+  - family-names: Silva
+    given-names: André
+  - family-names: Fang
+    given-names: Sen
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2025
+  journal: IEEE Transactions on Software Engineering
+  doi: 10.1109/TSE.2025.3581062
+  url: https://arxiv.org/abs/2312.15698
+  identifiers:
+  - type: other
+    value: arXiv:2312.15698
